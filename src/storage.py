@@ -34,13 +34,3 @@ def get_all_prices():
             FROM prices
         """).fetchall()
     return {(country, fuel): price for country, fuel, price in rows}
-
-def get_last_price(country, fuel):
-    with sqlite3.connect(DB_PATH) as conn:
-        row = conn.execute("""
-            SELECT price
-            FROM prices
-            WHERE country = ? and fuel = ?
-        """,
-        (country, fuel)).fetchone()
-    return row[0] if row else None
