@@ -3,7 +3,6 @@ from storage import init_db, save_all_prices, get_all_prices
 from notifier import send_email, format_changes
 from changes import find_changes
 from pathlib import Path
-
 import yaml
 
 FUELS = ("b95", "b98", "diesel")

@@ -1,6 +1,7 @@
 import sqlite3
+from pathlib import Path
 
-DB_PATH = "prices.db"
+DB_PATH = Path(__file__).resolve().parent.parent / "prices.db"
 
 def init_db():
     with sqlite3.connect(DB_PATH) as conn:

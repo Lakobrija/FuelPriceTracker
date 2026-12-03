@@ -1,5 +1,5 @@
-from bs4 import BeautifulSoup
 import requests
+from bs4 import BeautifulSoup
 
 URL = "https://www.amzs.si/na-poti/cene-goriv-po-evropi"
 headers = {"User-Agent": "Mozilla/5.0"}
